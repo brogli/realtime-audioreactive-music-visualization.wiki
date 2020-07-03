@@ -45,3 +45,11 @@
 * Moodkey5
 * Moodkey6
 * Moodkey7
+
+### VFX keys
+* strobo (toggeled)
+* color offsets (toggeled)
+* color inversion (toggeled)
+* kaleidoscope (toggeled)
+* blur (fader)
+* 
