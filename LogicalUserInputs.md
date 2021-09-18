@@ -79,5 +79,6 @@
 * pre-load scene (trigger)
 * activate scene (trigger)
 
-
+### Input management
+* switch between Keyboard-Input and Midicontrolle-Input (triggered)
 
