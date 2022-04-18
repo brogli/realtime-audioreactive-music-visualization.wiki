@@ -48,7 +48,7 @@
 * Moodkey7
 
 ### Explosionkeys
-8 pads that spawn some element. Active until element is finished (triggered).
+8 pads that trigger something that feels like an explosion of sound. Or drum heavy rythm based stuff. Active until element is finished (triggered).
 
 * Explosionkey0
 * Explosionkey1
