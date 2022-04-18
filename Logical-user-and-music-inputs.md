@@ -1,3 +1,4 @@
+## Scene scope
 ### Beat related
 
 * OneInFour: Activate something that reacts to one out of for beats.
@@ -58,6 +59,8 @@
 * Explosionkey6
 * Explosionkey7
 
+
+## Global scope
 ### VFX keys
 * strobo (toggeled)
 * color offsets (toggeled)
