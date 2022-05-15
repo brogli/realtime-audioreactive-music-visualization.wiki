@@ -1,0 +1,1 @@
+Trying to use the "official" .net coding guidelines documented [here](https://github.com/dotnet/runtime/blob/main/docs/coding-guidelines/coding-style.md) and [here](https://docs.microsoft.com/en-us/dotnet/csharp/fundamentals/coding-style/coding-conventions).
