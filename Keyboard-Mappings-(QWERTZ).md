@@ -1,10 +1,8 @@
 1-8 : select scene for loading, enter scene with SPACE
 
-QWER: turn on half/one/two/three beat offset
+G : reset beat counter
 
-ASDF: turn off half/one/two/three beat offset
-
-G : reset eight beat counter
+R : reload game settings
 
 
 ZUIO: trigger Melody Keys 1-4
