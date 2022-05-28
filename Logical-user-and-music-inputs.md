@@ -73,9 +73,8 @@
 ### Beat processing
 * switch between beat tapping and beatclock-input (triggered)
 * tap in beats (triggered)
-* offset within one beatclock beat (triggered)
-* offset first of four beats (triggered)
-* offset first of eight beats (triggered)
+* reset all but 1-8
+* reset 1-8 (also resets others)
 
 ### Scene management
 * scroll through scenes (fader)
