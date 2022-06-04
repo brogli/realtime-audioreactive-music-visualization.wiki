@@ -2,51 +2,52 @@
 ### Beat related
 Activate something that reacts to x out of y beats.
 
-| **InputName** | **Implemented <br>with Midi** | **Implemented <br>with Keyboard** |
-|---------------|---------------------------|-------------------------------|
-| OneInFour     | x                         |                               |
-| TwoInFour     | x                         |                               |
-| FourInFour    | x                         |                               |
-| EightInFour   | x                         |                               |
-| SixteenInFour | x                         |                               |
-| BPM           |                           |                               |
+| **InputName** | Type             | **Implemented <br>with Midi** | **Implemented <br>with Keyboard** |
+|---------------|------------------|-------------------------------|-----------------------------------|
+| OneInFour     | ToggeledAndFaded | x                             |                                   |
+| TwoInFour     | ToggeledAndFaded | x                             |                                   |
+| FourInFour    | ToggeledAndFaded | x                             |                                   |
+| EightInFour   | ToggeledAndFaded | x                             |                                   |
+| SixteenInFour | ToggeledAndFaded | x                             |                                   |
+| BPM           | ?                |                               |                                   |
+
 
 ### Volume related
 Activate something that reacts to the average (low frequency) volume
 
-| ****InputName**** | ****Implemented <br>with Midi**** | ****Implemented <br>with Keyboard**** |
-|-------------------|-------------------------------|-----------------------------------|
-| Volume            |                               |                                   |
-| Bass-Volume       |                               |                                   |
+| **InputName** | Type | **Implemented <br>with Midi** | **Implemented <br>with Keyboard** |
+|---------------|------|-------------------------------|-----------------------------------|
+| Volume        | ?    |                               |                                   |
+| Bass-Volume   | ?    |                               |                                   |
 
 ### Melodykeys
 8 Piano keys that activate something that can represent a melody. Active as long as pressed (toggeled).
 
-| **InputName** | **Implemented <br>with Midi** | **Implemented <br>with Keyboard** |
-|---------------|---------------------------|-------------------------------|
-| Melodykey0-7  | x                         |                               |
+| **InputName** | Type     | **Implemented <br>with Midi** | **Implemented <br>with Keyboard** |
+|---------------|----------|-------------------------------|-----------------------------------|
+| Melodykey0-7  | toggeled | x                             |                                   |
 
 ### Dronekeys
 8 different piano keys that activate something that can represent continuous sounds or effects like droning. Active as long as pressed (toggeled).
 
-| **InputName** | **Implemented <br>with Midi** | **Implemented <br>with Keyboard** |
-|---------------|---------------------------|-------------------------------|
-|  Dronekey0-7  | x                         |                               |
+| **InputName** | Type     | **Implemented <br>with Midi** | **Implemented <br>with Keyboard** |
+|---------------|----------|-------------------------------|-----------------------------------|
+| Dronekey0-7   | toggeled | x                             |                                   |
 
 ### Moodkeys
 8 different piano keys that influence the whole image, setting a new mood. Active until a different one is pressed (triggered).
 
-| **InputName** | **Implemented <br>with Midi** | **Implemented <br>with Keyboard** |
-|---------------|---------------------------|-------------------------------|
-|   Moodkey0-7  | x                         |                               |
+| **InputName** | Type      | **Implemented <br>with Midi** | **Implemented <br>with Keyboard** |
+|---------------|-----------|-------------------------------|-----------------------------------|
+| Moodkey0-7    | triggered | x                             |                                   |
 
 ### Explosionkeys
 8 pads that trigger something that feels like an explosion of sound. Or drum heavy rythm based stuff. Active until element is finished (triggered).
 
+| **InputName**   | Type      | **Implemented <br>with Midi** | **Implemented <br>with Keyboard** |
+|-----------------|-----------|-------------------------------|-----------------------------------|
+| ExplosionKey0-7 | triggered | x                             |                                   |
 
-|   **InputName**   |   **Implemented <br>with Midi**   |   ***Implemented <br>with Keyboard**  |
-|-------------------|-------------------------------|-----------------------------------|
-| Explosionkey0-7   | x                             |                                   |
 
 ## Global scope
 ### VFX keys
