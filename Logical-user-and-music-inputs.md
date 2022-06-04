@@ -6,6 +6,7 @@
 * FourInFour
 * EightInFour
 * SixteenInFour
+* BPM
 
 ### Volume related
 * Volume: Activate something that reacts to the average volume
