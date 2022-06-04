@@ -8,9 +8,25 @@
 * SixteenInFour
 * BPM
 
+| **InputName** | **Implemented with Midi** | **Implemented with Keyboard** |
+|---------------|---------------------------|-------------------------------|
+| OneInFour     | x                         |                               |
+| TwoInFour     | x                         |                               |
+| FourInFour    | x                         |                               |
+| EightInFour   | x                         |                               |
+| SixteenInFour | x                         |                               |
+| BPM           |                           |                               |
+
+
 ### Volume related
 * Volume: Activate something that reacts to the average volume
 * (Bass-Volume: Activate something that reacts to low frequencies)
+
+| ****InputName**** | ****Implemented with Midi**** | ****Implemented with Keyboard**** |
+|-------------------|-------------------------------|-----------------------------------|
+| Volume            |                               |                                   |
+| Bass-Volume       |                               |                                   |
+
 
 ### Melodykeys
 8 Piano keys that activate something that can represent a melody. Active as long as pressed (toggeled).
@@ -24,6 +40,10 @@
 * Melodykey6
 * Melodykey7
 
+| **InputName** | **Implemented with Midi** | **Implemented with Keyboard** |
+|---------------|---------------------------|-------------------------------|
+| Melodykey0-9  | x                         |                               |
+
 ### Dronekeys
 8 different piano keys that activate something that can represent continuous sounds or effects like droning. Active as long as pressed (toggeled).
 
@@ -35,6 +55,10 @@
 * Dronekey5
 * Dronekey6
 * Dronekey7
+
+| **InputName** | **Implemented with Midi** | **Implemented with Keyboard** |
+|---------------|---------------------------|-------------------------------|
+|  Dronekey0-9  | x                         |                               |
 
 ### Moodkeys
 8 different piano keys that influence the whole image, setting a new mood. Active until a different one is pressed (triggered).
@@ -48,6 +72,10 @@
 * Moodkey6
 * Moodkey7
 
+| **InputName** | **Implemented with Midi** | **Implemented with Keyboard** |
+|---------------|---------------------------|-------------------------------|
+|   Moodkey0-9  | x                         |                               |
+
 ### Explosionkeys
 8 pads that trigger something that feels like an explosion of sound. Or drum heavy rythm based stuff. Active until element is finished (triggered).
 
@@ -60,6 +88,9 @@
 * Explosionkey6
 * Explosionkey7
 
+|   **InputName**   |   **Implemented with Midi**   |   ***Implemented with Keyboard**  |
+|-------------------|-------------------------------|-----------------------------------|
+| Explosionkey0-9   | x                             |                                   |
 
 ## Global scope
 ### VFX keys
