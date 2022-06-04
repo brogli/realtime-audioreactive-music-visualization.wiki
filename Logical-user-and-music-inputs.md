@@ -8,7 +8,7 @@
 * SixteenInFour
 * BPM
 
-| **InputName** | **Implemented with Midi** | **Implemented with Keyboard** |
+| **InputName** | **Implemented <br>with Midi** | **Implemented <br>with Keyboard** |
 |---------------|---------------------------|-------------------------------|
 | OneInFour     | x                         |                               |
 | TwoInFour     | x                         |                               |
@@ -22,7 +22,7 @@
 * Volume: Activate something that reacts to the average volume
 * (Bass-Volume: Activate something that reacts to low frequencies)
 
-| ****InputName**** | ****Implemented with Midi**** | ****Implemented with Keyboard**** |
+| ****InputName**** | ****Implemented <br>with Midi**** | ****Implemented <br>with Keyboard**** |
 |-------------------|-------------------------------|-----------------------------------|
 | Volume            |                               |                                   |
 | Bass-Volume       |                               |                                   |
@@ -40,7 +40,7 @@
 * Melodykey6
 * Melodykey7
 
-| **InputName** | **Implemented with Midi** | **Implemented with Keyboard** |
+| **InputName** | **Implemented <br>with Midi** | **Implemented <br>with Keyboard** |
 |---------------|---------------------------|-------------------------------|
 | Melodykey0-9  | x                         |                               |
 
@@ -56,7 +56,7 @@
 * Dronekey6
 * Dronekey7
 
-| **InputName** | **Implemented with Midi** | **Implemented with Keyboard** |
+| **InputName** | **Implemented <br>with Midi** | **Implemented <br>with Keyboard** |
 |---------------|---------------------------|-------------------------------|
 |  Dronekey0-9  | x                         |                               |
 
@@ -72,7 +72,7 @@
 * Moodkey6
 * Moodkey7
 
-| **InputName** | **Implemented with Midi** | **Implemented with Keyboard** |
+| **InputName** | **Implemented <br>with Midi** | **Implemented <br>with Keyboard** |
 |---------------|---------------------------|-------------------------------|
 |   Moodkey0-9  | x                         |                               |
 
@@ -88,31 +88,50 @@
 * Explosionkey6
 * Explosionkey7
 
-|   **InputName**   |   **Implemented with Midi**   |   ***Implemented with Keyboard**  |
+|   **InputName**   |   **Implemented <br>with Midi**   |   ***Implemented <br>with Keyboard**  |
 |-------------------|-------------------------------|-----------------------------------|
 | Explosionkey0-9   | x                             |                                   |
 
 ## Global scope
 ### VFX keys
-* strobo (toggeled)
-* color offsets (toggeled)
-* color inversion (toggeled)
-* kaleidoscope (toggeled)
-* blur (fader)
-* fade to white (fader)
-* fade to black (fader)
+| **InputName**   | **Type** | **Implemented <br>with Midi** | **Implemented <br>with Keyboard** |
+|-----------------|----------|---------------------------|-------------------------------|
+| strobo          | toggeled |                           |                               |
+| color offsets   | toggeled |                           |                               |
+| color inversion | toggeled |                           |                               |
+| kaleidoscope    | toggeled |                           |                               |
+| blur            | fader    |                           |                               |
+| fade to white   | fader    |                           |                               |
+| fade to black   | fader    |                           |                               |
 
 ### Beat processing
-* switch between beat tapping and beatclock-input (triggered)
+* switch between <br>beat tapping and <br>beatclock-input (triggered)
 * tap in beats (triggered)
 * reset all but 1-8
 * reset 1-8 (also resets others)
+
+| **InputName**                                                       | **Type**  | **Implemented <br>with Midi** | **Implemented <br>with Keyboard** |
+|---------------------------------------------------------------------|-----------|---------------------------|-------------------------------|
+| switch between <br>beat tapping and <br>beatclock-input (triggered) | triggered |                           |                               |
+| tap in beats                                                        | triggered |                           |                               |
+| reset all but 1-8                                                   | triggered |                           |                               |
+| reset 1-8                                                           | triggered |                           |                               |
 
 ### Scene management
 * scroll through scenes (fader)
 * pre-load scene (trigger)
 * activate scene (trigger)
 
+| **InputName**         | **Type**  | **Implemented with Midi** | **Implemented with Keyboard** |
+|-----------------------|-----------|---------------------------|-------------------------------|
+| scroll through scenes | fader     |                           |                               |
+| pre-load scene        | triggered |                           |                               |
+| activate scene        | triggered |                           |                               |
+
+
 ### Input management
-* switch between Keyboard-Input and Midicontrolle-Input (triggered)
+* switch between <br>Keyboard-Input <br>and Midicontrolle-Input (triggered)
+| **InputName**                                                 | **Type**  | **Implemented with Midi** | **Implemented with Keyboard** |
+|---------------------------------------------------------------|-----------|---------------------------|-------------------------------|
+| switch between <br>Keyboard-Input <br>and Midicontrolle-Input | triggered |                           |                               |
 
