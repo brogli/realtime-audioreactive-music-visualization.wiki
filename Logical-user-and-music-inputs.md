@@ -2,15 +2,14 @@
 ### Beat related
 Activate something that reacts to x out of y beats.
 
-| **InputName** | Type             | **Implemented <br>with Midi** | **Implemented <br>with Keyboard** |
-|---------------|------------------|-------------------------------|-----------------------------------|
-| OneInFour     | ToggeledAndFaded | x                             |                                   |
-| TwoInFour     | ToggeledAndFaded | x                             |                                   |
-| FourInFour    | ToggeledAndFaded | x                             |                                   |
-| EightInFour   | ToggeledAndFaded | x                             |                                   |
-| SixteenInFour | ToggeledAndFaded | x                             |                                   |
-| BPM           | ?                |                               |                                   |
-
+| **InputName** | Type             | **Implemented <br>with Midi** | **Implemented <br>with Keyboard** | Keyboard mapping |
+|---------------|------------------|-------------------------------|-----------------------------------|------------------|
+| OneInFour     | ToggeledAndFaded | x                             |                                   |                  |
+| TwoInFour     | ToggeledAndFaded | x                             |                                   |                  |
+| FourInFour    | ToggeledAndFaded | x                             |                                   |                  |
+| EightInFour   | ToggeledAndFaded | x                             |                                   |                  |
+| SixteenInFour | ToggeledAndFaded | x                             |                                   |                  |
+| BPM           | ?                |                               |                                   |                  |
 
 ### Volume related
 Activate something that reacts to the average (low frequency) volume
