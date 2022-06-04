@@ -85,3 +85,9 @@ Activate something that reacts to the average (low frequency) volume
 |---------------------------------------------------------------|-----------|---------------------------|-------------------------------|
 | switch between <br>Keyboard-Input <br>and Midicontrolle-Input | triggered |                           |                               |
 
+### General
+
+| **InputName**                 | Type      | **Implemented <br>with Midi** | **Implemented <br>with Keyboard** | Keyboard mapping |
+|-------------------------------|-----------|-------------------------------|-----------------------------------|------------------|
+| Reload GameSettings           | triggered |                               | x                                 | r                |
+| Reset GameSettings to default | triggered |                               | x                                 | q                |
