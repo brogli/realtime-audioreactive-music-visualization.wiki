@@ -15,10 +15,10 @@ Activate something that reacts to x out of y beats.
 ### Volume related
 Activate something that reacts to the average (low frequency) volume
 
-| **InputName** | Type | **Implemented <br>with Midi** | **Implemented <br>with Keyboard** |
-|---------------|------|-------------------------------|-----------------------------------|
-| Volume        | ?    |                               |                                   |
-| Bass-Volume   | ?    |                               |                                   |
+| **InputName**        | Type             | **Implemented <br>with Midi** | **Implemented <br>with Keyboard** | Keyboard mapping |
+|----------------------|------------------|-------------------------------|-----------------------------------|------------------|
+| Average Volume       | ToggeledAndFaded | x                             | x                                 | F1               |
+| Low Frequency Volume | ToggeledAndFaded | x                             | x                                 | F2               |
 
 ### Melodykeys
 8 Piano keys that activate something that can represent a melody. Active as long as pressed (toggeled).
