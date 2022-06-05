@@ -25,28 +25,28 @@ Activate something that reacts to the average (low frequency) volume
 
 | **InputName** | Type     | **Implemented <br>with Midi** | **Implemented <br>with Keyboard** | Keyboard mapping |
 |---------------|----------|-------------------------------|-----------------------------------|------------------|
-| Melodykey0-7  | toggeled | x                             |                                   |                  |
+| Melodykey0-7  | toggeled | x                             |                                   | uiop jklö        |
 
 ### Dronekeys
 8 different piano keys that activate something that can represent continuous sounds or effects like droning. Active as long as pressed (toggeled).
 
 | **InputName** | Type     | **Implemented <br>with Midi** | **Implemented <br>with Keyboard** | Keyboard mapping |
 |---------------|----------|-------------------------------|-----------------------------------|------------------|
-| Dronekey0-7   | toggeled | x                             |                                   |                  |
+| Dronekey0-7   | toggeled | x                             |                                   | qwer asdf        |
 
 ### Moodkeys
 8 different piano keys that influence the whole image, setting a new mood. Active until a different one is pressed (triggered).
 
 | **InputName** | Type      | **Implemented <br>with Midi** | **Implemented <br>with Keyboard** | Keyboard mapping |
 |---------------|-----------|-------------------------------|-----------------------------------|------------------|
-| Moodkey0-7    | triggered | x                             |                                   |                  |
+| Moodkey0-7    | triggered | x                             |                                   | yxcvbnm,       |
 
 ### Explosionkeys
 8 pads that trigger something that feels like an explosion of sound. Or drum heavy rythm based stuff. Active until element is finished (triggered).
 
 | **InputName**   | Type      | **Implemented <br>with Midi** | **Implemented <br>with Keyboard** | Keyboard mapping |
 |-----------------|-----------|-------------------------------|-----------------------------------|------------------|
-| ExplosionKey0-7 | triggered | x                             |                                   |                  |
+| ExplosionKey0-7 | triggered | x                             |                                   | Num1-8           |
 
 
 ## Global scope
