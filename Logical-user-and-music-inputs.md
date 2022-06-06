@@ -72,12 +72,13 @@ Activate something that reacts to the average (low frequency) volume
 
 ### Scene management
 
-| **InputName**         | **Type**  | **Implemented with Midi** | **Implemented with Keyboard** |
-|-----------------------|-----------|---------------------------|-------------------------------|
-| scroll through scenes | fader     |                           |                               |
-| pre-load scene        | triggered |                           |                               |
-| activate scene        | triggered |                           |                               |
-
+| **InputName**         | **Type**  | **Implemented with Midi** | **Implemented with Keyboard** | Keyboard mapping |
+|-----------------------|-----------|---------------------------|-------------------------------|------------------|
+| scroll through scenes | fader     |                           |                               |                  |
+| pre-load scene        | triggered |                           |                               |                  |
+| activate scene        | triggered |                           | x                             | space            |
+| load scene 0          | triggered |                           | x                             | 1                |
+| load scene 1          | triggered |                           | x                             | 2                |
 
 ### Input management
 
