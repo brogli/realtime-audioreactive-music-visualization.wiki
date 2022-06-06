@@ -90,5 +90,5 @@ Activate something that reacts to the average (low frequency) volume
 
 | **InputName**                 | Type      | **Implemented <br>with Midi** | **Implemented <br>with Keyboard** | Keyboard mapping |
 |-------------------------------|-----------|-------------------------------|-----------------------------------|------------------|
-| Reload GameSettings           | triggered |                               | x                                 | r                |
-| Reset GameSettings to default | triggered |                               | x                                 | q                |
+| Reload GameSettings           | triggered |                               | x                                 | Ctrl + r         |
+| Reset GameSettings to default | triggered |                               | x                                 | Ctrl + q         |
