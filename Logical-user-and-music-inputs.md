@@ -19,6 +19,7 @@ Activate something that reacts to the average (low frequency) volume
 |----------------------|------------------|-------------------------------|-----------------------------------|------------------|
 | Average Volume       | ToggeledAndFaded | x                             | x                                 | F1               |
 | Low Frequency Volume | ToggeledAndFaded | x                             | x                                 | F2               |
+| Reset Volume Max     | Triggered        |                               |                                   |                 |
 
 ### Melodykeys
 8 Piano keys that activate something that can represent a melody. Active as long as pressed (toggeled).
