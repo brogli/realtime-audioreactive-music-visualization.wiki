@@ -1,5 +1,3 @@
-1-8 : select scene for loading, enter scene with SPACE
-
 G : reset beat counter
 
 R : reload game settings
@@ -42,6 +40,10 @@ Numpad1-8 : trigger Explosion Keys
 Numpat +, - : increase/decrease global intensity
 
 
-arrow right : next scene state
+arrow right : select next scene state
 
-arrow left : previous scene state
+arrow left : select previous scene state
+
+enter : load selected scene
+
+space : activate loaded scene
