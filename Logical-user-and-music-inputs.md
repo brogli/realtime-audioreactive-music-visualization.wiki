@@ -68,8 +68,8 @@ Activate something that reacts to the average (low frequency) volume
 |---------------------------------------------------------------------|-----------|---------------------------|-------------------------------|
 | switch between <br>beat tapping and <br>beatclock-input (triggered) | triggered |                           |                               |
 | tap in beats                                                        | triggered |                           |                               |
-| reset 1-4 (also resets 1-8)                                         | triggered |                           |                               |
-| reset 1-8 (also resets 1-4)                                         | triggered |                           |                               |
+| reset 1-4 (also resets 1-8)                                         | triggered |x                          |ctrl+F1                        |
+| reset 1-8 (also resets 1-4)                                         | triggered |x                          |ctrl+F2                        |
 | offset beatclock (four in four) by -0.5 to 0.5                      | fader     |                           |                               |
 
 ### Scene management
