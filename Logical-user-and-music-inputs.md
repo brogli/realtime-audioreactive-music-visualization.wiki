@@ -54,14 +54,14 @@ Activate something that reacts to the average (low frequency) volume
 ### VFX keys
 | **InputName**                | **Type** | **Implemented <br>with Midi** | **Implemented <br>with Keyboard** |
 |------------------------------|----------|---------------------------|-------------------------------|
-| strobo                       | toggeled |                           | alt + F1                      |
-| color overlay                | toggeled |                           | alt + F2                      |
-| color invert                 | toggeled |                           | alt + F3                      |
-| color invert four in four    | toggeled |                           | alt + F4                      |
-| Text overlay BSII            | toggeled |                           | alt + F5                      |
-| Random text overlay          | toggeled |                           | alt + F6                      |
-| Sobel neon                   | toggeled |                           | alt + F7                      |
-| rainbow flow                 | toggeled |                           | alt + F8                      |
+| strobo                       | toggeled |                           | shift + F1                      |
+| color overlay                | toggeled |                           | shift + F2                      |
+| color invert                 | toggeled |                           | shift + F3                      |
+| color invert four in four    | toggeled |                           | shift + F4                      |
+| Text overlay BSII            | toggeled |                           | shift + F5                      |
+| Random text overlay          | toggeled |                           | shift + F6                      |
+| Sobel neon                   | toggeled |                           | shift + F7                      |
+| rainbow flow                 | toggeled |                           | shift + F8                      |
 | blur                         | fader    | x                         |no                             |
 | fade to white                | fader    | x                         |no                             |
 | fade to black                | fader    | x                         |no                             |
