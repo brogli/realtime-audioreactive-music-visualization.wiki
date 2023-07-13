@@ -62,7 +62,7 @@ Activate something that reacts to the average (low frequency) volume
 | Random text overlay          | toggeled |                           | shift + F6                      |
 | Sobel neon                   | toggeled |                           | shift + F7                      |
 | rainbow flow                 | toggeled |                           | shift + F8                      |
-| blur                         | fader    | x                         |no                             |
+| fade to blur                 | fader    | x                         |no                             |
 | fade to white                | fader    | x                         |no                             |
 | fade to black                | fader    | x                         |no                             |
 
