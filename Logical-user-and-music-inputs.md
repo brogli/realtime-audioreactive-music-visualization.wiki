@@ -52,15 +52,19 @@ Activate something that reacts to the average (low frequency) volume
 
 ## Global scope
 ### VFX keys
-| **InputName**   | **Type** | **Implemented <br>with Midi** | **Implemented <br>with Keyboard** |
-|-----------------|----------|---------------------------|-------------------------------|
-| strobo          | toggeled |                           |                               |
-| color offsets   | toggeled |                           |                               |
-| color inversion | toggeled |                           |                               |
-| kaleidoscope    | toggeled |                           |                               |
-| blur            | fader    |                           |                               |
-| fade to white   | fader    |                           |                               |
-| fade to black   | fader    |                           |                               |
+| **InputName**                | **Type** | **Implemented <br>with Midi** | **Implemented <br>with Keyboard** |
+|------------------------------|----------|---------------------------|-------------------------------|
+| strobo                       | toggeled |                           | alt + F1                      |
+| color overlay                | toggeled |                           | alt + F2                      |
+| color invert                 | toggeled |                           | alt + F3                      |
+| color invert four in four    | toggeled |                           | alt + F4                      |
+| Text overlay BSII            | toggeled |                           | alt + F5                      |
+| Random text overlay          | toggeled |                           | alt + F6                      |
+| Sobel neon                   | toggeled |                           | alt + F7                      |
+| rainbow flow                 | toggeled |                           | alt + F8                      |
+| blur                         | fader    | x                         |no                             |
+| fade to white                | fader    | x                         |no                             |
+| fade to black                | fader    | x                         |no                             |
 
 ### Beat processing
 
